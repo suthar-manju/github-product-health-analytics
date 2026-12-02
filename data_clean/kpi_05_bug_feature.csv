@@ -1,0 +1,4 @@
+repo,bugs,features,other,bug_to_feature_ratio,pct_labelled_bug_or_feature
+numpy/numpy,1176,147,1296,8.0,50.5
+pandas-dev/pandas,2144,621,1572,3.45,63.8
+scikit-learn/scikit-learn,679,387,959,1.75,52.6

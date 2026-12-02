@@ -1,0 +1,16 @@
+LABEL MAPPING
+
+pandas-dev/pandas
+Bug = [label names that mean bug]
+Feature = [label names that mean enhancement or new feature]
+Other = everything else
+
+numpy/numpy
+Bug = [...]
+Feature = [...]
+Other = everything else
+
+scikit-learn/scikit-learn
+Bug = [...]
+Feature = [...]
+Other = everything else

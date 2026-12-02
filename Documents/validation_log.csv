@@ -1,0 +1,34 @@
+check,repo,rows_affected,action
+duplicate issue/PR number,pandas-dev/pandas,0,dropped
+duplicate issue/PR number,numpy/numpy,0,dropped
+duplicate issue/PR number,scikit-learn/scikit-learn,0,dropped
+created outside window,pandas-dev/pandas,0,dropped
+created outside window,numpy/numpy,0,dropped
+created outside window,scikit-learn/scikit-learn,0,dropped
+closed but closed_at missing,pandas-dev/pandas,0,"kept, excluded from time to close"
+closed but closed_at missing,numpy/numpy,0,"kept, excluded from time to close"
+closed but closed_at missing,scikit-learn/scikit-learn,0,"kept, excluded from time to close"
+closed_at earlier than created_at,pandas-dev/pandas,0,closed_at set to missing
+closed_at earlier than created_at,numpy/numpy,0,closed_at set to missing
+closed_at earlier than created_at,scikit-learn/scikit-learn,0,closed_at set to missing
+open issue that has closed_at,pandas-dev/pandas,0,closed_at set to missing
+open issue that has closed_at,numpy/numpy,0,closed_at set to missing
+open issue that has closed_at,scikit-learn/scikit-learn,0,closed_at set to missing
+empty title,pandas-dev/pandas,0,kept
+empty title,numpy/numpy,0,kept
+empty title,scikit-learn/scikit-learn,0,kept
+duplicate comment id,pandas-dev/pandas,0,dropped
+duplicate comment id,numpy/numpy,0,dropped
+duplicate comment id,scikit-learn/scikit-learn,0,dropped
+comment earlier than its issue,pandas-dev/pandas,0,ignored for first response
+comment earlier than its issue,numpy/numpy,0,ignored for first response
+comment earlier than its issue,scikit-learn/scikit-learn,0,ignored for first response
+PR merged_at earlier than created_at,pandas-dev/pandas,0,merged_at set to missing
+PR merged_at earlier than created_at,numpy/numpy,0,merged_at set to missing
+PR merged_at earlier than created_at,scikit-learn/scikit-learn,0,merged_at set to missing
+draft or unpublished release,pandas-dev/pandas,0,dropped
+draft or unpublished release,numpy/numpy,0,dropped
+draft or unpublished release,scikit-learn/scikit-learn,0,dropped
+duplicate release tag,pandas-dev/pandas,0,dropped
+duplicate release tag,numpy/numpy,0,dropped
+duplicate release tag,scikit-learn/scikit-learn,0,dropped

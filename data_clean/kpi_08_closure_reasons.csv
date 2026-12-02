@@ -1,0 +1,4 @@
+repo,closed,completed,not_planned,other_or_unknown,pct_closed_as_not_planned
+numpy/numpy,2114,1694,404,16,19.1
+pandas-dev/pandas,3827,3675,137,15,3.6
+scikit-learn/scikit-learn,1653,1437,207,9,12.5

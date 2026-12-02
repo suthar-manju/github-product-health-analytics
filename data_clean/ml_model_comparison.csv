@@ -1,0 +1,5 @@
+model,features,roc_auc,accuracy,precision_slow,recall_slow,f1_slow
+Baseline,Always predict the more common answer,0.5,0.62,,,
+A,"Basics only (repo, who opened it, sizes, weekday)",0.594,0.568,0.444,0.538,0.486
+B,Basics + title words,0.639,0.598,0.477,0.58,0.523
+C,Basics + title words + issue-type label,0.66,0.619,0.499,0.583,0.538

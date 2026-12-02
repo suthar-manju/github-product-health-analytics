@@ -1,0 +1,42 @@
+ML BASELINE FINDINGS (predictive, not causal)
+
+TASK
+Predict whether an issue will NOT be closed within 90 days, using only
+information known when it is opened. Train: issues created 2023-2024
+(6,819 issues). Test: issues created 2025 (2,162 issues).
+Slow share: train 38.1%, test 38.0%.
+
+MODELS (logistic regression, default settings, class-balanced)
+A (basics): AUC 0.594
+B (basics + title words): AUC 0.639   <- headline model
+C (B + issue-type label): AUC 0.660   <- sensitivity check only
+Baseline (always predict fast): accuracy 0.620
+Model B on the test set: accuracy 0.598, precision for slow 0.477,
+recall for slow 0.580.
+Confusion matrix (B): of 822 truly slow issues, 477 caught and 345 missed;
+of 1,340 fast issues, 524 wrongly flagged as slow.
+
+WHAT GOES WITH SLOW RESOLUTION (associations)
+- Opened by a project member: odds ratio 1.55 (strongest non-text feature)
+- Opened by an outside contributor 0.81, unknown author 0.80
+- Weekday: small differences (0.85 to 1.05)
+- Title words toward slow: enh, generic, support, implement, adding, allow,
+  provide, add (feature-request language)
+- Title words toward fast: broken, style, typo, build, ci, wheel, problem
+  (bug and small-fix language)
+- Word odds ratios are for TF-IDF weight, so single-word effects are overstated.
+  The theme (feature vs bug wording) is the finding, not any one word.
+
+CHECKS
+- Shuffled-label AUC: 0.491, 0.521, 0.505, 0.502, 0.514 (near 0.5, no leakage found)
+- AUC by repo: numpy 0.588, pandas 0.619, scikit-learn 0.703
+
+LIMITATIONS
+- Prediction is not causation: these features go with slow closure, they do not cause it.
+- Only creation-time information is used. Maintainer actions after opening are not.
+- "Slow" mixes issues closed late with issues never closed.
+- The model is a baseline with default settings and was not tuned.
+- Model B's accuracy (59.8%) is below the always-fast baseline (62.0%);
+  its value is in the explanation and in catching slow issues, not in accuracy.
+- Model C may use labels added after opening, so B is the honest headline.
+- Trained on 2023-2024 and tested on 2025, so the test reflects only one year.

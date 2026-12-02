@@ -1,0 +1,4 @@
+repo,issues,open_issues,pct_responded,median_first_response_hours,median_days_to_close,pct_closed,pct_closed_90d,median_backlog_age_days,bug_to_feature,median_days_to_merge,releases_per_year,median_release_gap_days
+numpy/numpy,2619,505,89.0,4.9,3.39,80.7,67.0,846.0,8.0,0.42,10.7,31.5
+pandas-dev/pandas,4337,510,88.1,11.4,20.84,88.2,55.8,1006.0,3.45,0.87,6.0,37.8
+scikit-learn/scikit-learn,2025,372,88.3,13.6,5.04,81.6,68.3,932.0,1.75,1.95,6.0,50.0

@@ -1,0 +1,13 @@
+repo,metric,n,mean,median,p25,p75,p90,max
+numpy/numpy,First response time (hours),2332,274.31,4.9,0.89,22.06,129.09,26021.47
+pandas-dev/pandas,First response time (hours),3822,836.23,11.42,2.88,60.93,549.01,32245.2
+scikit-learn/scikit-learn,First response time (hours),1789,166.03,13.57,3.22,51.45,177.11,31154.69
+numpy/numpy,Time to close (days),2114,84.27,3.39,0.42,33.18,273.54,1374.32
+pandas-dev/pandas,Time to close (days),3827,227.86,20.84,1.53,315.95,890.27,1400.86
+scikit-learn/scikit-learn,Time to close (days),1653,70.83,5.04,0.83,39.16,209.73,1367.73
+numpy/numpy,PR merge time (days),3845,9.65,0.42,0.08,2.86,15.56,957.39
+pandas-dev/pandas,PR merge time (days),6595,7.38,0.87,0.18,3.38,13.17,934.13
+scikit-learn/scikit-learn,PR merge time (days),3877,21.93,1.95,0.29,11.75,47.41,932.92
+numpy/numpy,Backlog age of open issues (days),505,865.6,845.82,606.74,1113.17,1323.57,1425.85
+pandas-dev/pandas,Backlog age of open issues (days),510,960.17,1006.11,721.28,1239.47,1346.7,1424.79
+scikit-learn/scikit-learn,Backlog age of open issues (days),372,915.12,931.77,632.78,1210.49,1338.81,1417.6

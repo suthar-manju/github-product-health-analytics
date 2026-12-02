@@ -1,0 +1,20 @@
+Extraction date: 2026-11-30 15:28
+Window: issues/PRs created 2023-01-01 to 2025-12-31
+
+pandas-dev/pandas
+  issues: 4337 | first created: 2023-01-01T09:14:02Z | last created: 2025-12-31T22:50:48Z
+  open issues: 510 | closed: 3827
+  pull requests: 8625 | merged: 6675
+  duplicate items: 0 | comments: 55152 | duplicate comments: 0 | releases: 126
+
+numpy/numpy
+  issues: 2619 | first created: 2023-01-01T12:19:16Z | last created: 2025-12-30T22:19:17Z
+  open issues: 505 | closed: 2114
+  pull requests: 4907 | merged: 4150
+  duplicate items: 0 | comments: 39079 | duplicate comments: 0 | releases: 150
+
+scikit-learn/scikit-learn
+  issues: 2025 | first created: 2023-01-02T07:30:04Z | last created: 2025-12-28T11:08:40Z
+  open issues: 372 | closed: 1653
+  pull requests: 5238 | merged: 3890
+  duplicate items: 0 | comments: 40730 | duplicate comments: 0 | releases: 51

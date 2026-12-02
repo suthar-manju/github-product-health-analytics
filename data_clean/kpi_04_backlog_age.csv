@@ -1,0 +1,4 @@
+repo,issues_in_window,open_issues,pct_still_open,median_age_days,p90_age_days,oldest_days,under_30d,d30_to_90,d90_to_365,over_365d
+numpy/numpy,2619,505,19.3,846.0,1326.0,1426.0,0,0,12,493
+pandas-dev/pandas,4337,510,11.8,1006.0,1347.0,1425.0,0,0,14,496
+scikit-learn/scikit-learn,2025,372,18.4,932.0,1339.0,1418.0,0,0,5,367

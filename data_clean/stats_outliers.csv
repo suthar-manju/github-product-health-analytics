@@ -1,0 +1,13 @@
+metric,repo,n,outliers,pct_outliers,median_all,median_without_outliers
+First response time (hours),numpy,2332,50,2.1,4.9,4.5
+First response time (hours),pandas,3822,164,4.3,11.42,10.21
+First response time (hours),scikit-learn,1789,21,1.2,13.57,13.38
+Time to close (days),numpy,2114,0,0.0,3.39,3.39
+Time to close (days),pandas,3827,0,0.0,20.84,20.84
+Time to close (days),scikit-learn,1653,0,0.0,5.04,5.04
+PR merge time (days),numpy,3845,7,0.2,0.42,0.42
+PR merge time (days),pandas,6595,16,0.2,0.87,0.87
+PR merge time (days),scikit-learn,3877,0,0.0,1.95,1.95
+Backlog age of open issues (days),numpy,505,0,0.0,845.82,845.82
+Backlog age of open issues (days),pandas,510,0,0.0,1006.11,1006.11
+Backlog age of open issues (days),scikit-learn,372,0,0.0,931.77,931.77

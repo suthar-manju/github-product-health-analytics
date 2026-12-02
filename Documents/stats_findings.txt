@@ -1,0 +1,82 @@
+STATISTICAL FINDINGS (observational, not causal)
+
+Data: 8,981 issues (numpy 2,619; pandas 4,337; scikit-learn 2,025) and 18,351
+pull requests, created 2023-01-01 to 2025-12-31, bots excluded.
+Extraction date: see extraction_log.txt
+
+1. FIRST RESPONSE
+   Median hours: numpy 4.9, pandas 11.4, scikit-learn 13.6
+   (Kruskal-Wallis p<0.001, effect small, eta-squared 0.034).
+   numpy is faster than both (Cliff's delta -0.23 and -0.24, small, p<0.001).
+   pandas vs scikit-learn: no difference (delta 0.003, p=1.0).
+   Share of issues with a first human response: 89.0% / 88.1% / 88.3%
+   (p=0.505, negligible).
+
+2. TIME TO CLOSE
+   Median days (closed issues only): numpy 3.4, pandas 20.8, scikit-learn 5.0
+   (p<0.001, effect small, eta-squared 0.053).
+   Closed within 90 days (all issues): 67.0% / 55.8% / 68.3%.
+   pandas is 11.2 points below numpy and 12.5 points below scikit-learn
+   (p<0.001, Cramer's V 0.12, small). numpy vs scikit-learn: 1.3 points, no
+   difference (p=1.0).
+   Still open: 19.3% / 11.8% / 18.4%. pandas has the smallest share open
+   (Cramer's V 0.099, negligible).
+   Closed after 90 days: about 32% of pandas issues vs about 13-14% for the others.
+   Reading: pandas is slower on the typical issue but closes more of its
+   backlog eventually.
+
+3. PULL REQUEST MERGE TIME
+   Median days, all PRs: numpy 0.42, pandas 0.87, scikit-learn 1.95.
+   Backport PRs (title contains "backport") are 9.7% of pandas PRs (830) and
+   merge in a median of 0.10 days. They are under 1% for numpy and scikit-learn.
+   Without backports: numpy 0.43, pandas 1.08, scikit-learn 1.95. Order unchanged.
+   Kruskal-Wallis without backports: p<0.001, eta-squared 0.045 (small).
+   Pairs without backports: numpy vs pandas delta -0.214 (small), numpy vs
+   scikit-learn delta -0.303 (small), pandas vs scikit-learn delta -0.132
+   (negligible). All p<0.001.
+   Share of PRs merged without backports: numpy 83.7%, pandas 75.0%,
+   scikit-learn 74.2%. (With backports: 83.7% / 77.3% / 74.2%.)
+   Reading: numpy merges faster than both. Pandas and scikit-learn are close
+   once backports are removed.
+
+4. BACKLOG AGE (open issues created 2023-2025)
+   Median days: numpy 846, pandas 1,006, scikit-learn 932
+   (p<0.001, effect small, eta-squared 0.015).
+   Only numpy vs pandas differs (delta -0.175, small). The other pairs do not
+   (p=0.068 and p=0.132).
+   Open issues in the dataset: numpy 505, pandas 510, scikit-learn 372.
+
+5. DIFFERENCES I WILL NOT HIGHLIGHT
+   - Share of issues getting a first response (negligible)
+   - pandas vs scikit-learn first response time
+   - numpy vs scikit-learn median time to close (delta -0.06)
+   - numpy vs scikit-learn and pandas vs scikit-learn backlog age
+   - pandas vs scikit-learn PR merge time without backports (negligible)
+
+6. OUTLIERS
+   Flagged under 5% for first response time (2.1%, 4.3%, 1.2%) and about 0% for
+   the other metrics. Medians barely changed without them (pandas first response
+   11.4 to 10.2 hours). Outliers were kept in all tests.
+
+7. EARLY LOOK AT WHAT GOES WITH SLOW CLOSURE (associations only)
+   Closed within 90 days, numpy / pandas / scikit-learn:
+   - Bugs 67.5 / 57.0 / 73.0%, features 30.6 / 37.5 / 43.2%
+   - Opened by maintainers 62.0 / 47.6 / 52.9%, by outside contributors
+     68.2 / 57.8 / 73.0%
+   - Got a response within 48h 71.7 / 61.3 / 70.8%, did not 53.6 / 46.2 / 63.6%
+   - Description length: no consistent pattern
+
+8. OVERALL
+   No repo wins on every measure. numpy is fastest on response, closing and
+   PR merging. pandas has the smallest share of issues still open.
+   scikit-learn is close to numpy on 90-day closure but slower on first
+   response and PR merging. All effect sizes are small.
+
+LIMITATIONS
+- Comparison between repositories is observational. It cannot show why they differ.
+- Only issues created 2023-2025 are included.
+- Issues are not independent (same maintainers, shared periods of high activity).
+- Median time to close counts only issues that were closed.
+- First response = first human comment by someone other than the author, not
+  necessarily a maintainer.
+- Backport PRs were checked by title and excluded from the PR comparison.

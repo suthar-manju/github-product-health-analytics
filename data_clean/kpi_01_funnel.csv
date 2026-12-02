@@ -1,0 +1,4 @@
+repo,opened,got_first_response,pct_responded,closed,pct_closed,closed_without_response
+numpy/numpy,2619,2332,89.0,2114,80.7,231
+pandas-dev/pandas,4337,3822,88.1,3827,88.2,464
+scikit-learn/scikit-learn,2025,1789,88.3,1653,81.6,232

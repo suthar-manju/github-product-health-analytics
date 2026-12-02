@@ -1,0 +1,13 @@
+metric,repo_A,repo_B,median_A,median_B,cliffs_delta,effect,tends_to_be_larger,p_adjusted
+First response time (hours),numpy,pandas,4.9,11.42,-0.232,small,pandas,<0.001
+First response time (hours),numpy,scikit-learn,4.9,13.57,-0.24,small,scikit-learn,<0.001
+First response time (hours),pandas,scikit-learn,11.42,13.57,0.003,negligible,pandas,1.000
+Time to close (days),numpy,pandas,3.39,20.84,-0.282,small,pandas,<0.001
+Time to close (days),numpy,scikit-learn,3.39,5.04,-0.062,negligible,scikit-learn,0.003
+Time to close (days),pandas,scikit-learn,20.84,5.04,0.243,small,pandas,<0.001
+PR merge time (days),numpy,pandas,0.42,0.87,-0.147,small,pandas,<0.001
+PR merge time (days),numpy,scikit-learn,0.42,1.95,-0.304,small,scikit-learn,<0.001
+PR merge time (days),pandas,scikit-learn,0.87,1.95,-0.195,small,scikit-learn,<0.001
+Backlog age of open issues (days),numpy,pandas,845.82,1006.11,-0.175,small,pandas,<0.001
+Backlog age of open issues (days),numpy,scikit-learn,845.82,931.77,-0.09,negligible,scikit-learn,0.068
+Backlog age of open issues (days),pandas,scikit-learn,1006.11,931.77,0.079,negligible,pandas,0.132

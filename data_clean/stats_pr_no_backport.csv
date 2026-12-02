@@ -1,0 +1,4 @@
+repo_A,repo_B,cliffs_delta,effect,p_adjusted
+numpy,pandas,-0.214,small,<0.001
+numpy,scikit-learn,-0.303,small,<0.001
+pandas,scikit-learn,-0.132,negligible,<0.001

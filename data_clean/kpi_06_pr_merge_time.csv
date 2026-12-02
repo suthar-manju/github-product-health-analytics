@@ -1,0 +1,4 @@
+repo,prs,merged_prs,pct_merged,median_days_to_merge,p90_days_to_merge
+numpy/numpy,4595,3845,83.7,0.42,15.6
+pandas-dev/pandas,8534,6595,77.3,0.87,13.2
+scikit-learn/scikit-learn,5222,3877,74.2,1.95,47.5

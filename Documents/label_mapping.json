@@ -1,0 +1,27 @@
+{
+  "pandas-dev/pandas": {
+    "bug": [
+      "Bug"
+    ],
+    "feature": [
+      "Enhancement"
+    ]
+  },
+  "numpy/numpy": {
+    "bug": [
+      "00 - Bug"
+    ],
+    "feature": [
+      "01 - Enhancement"
+    ]
+  },
+  "scikit-learn/scikit-learn": {
+    "bug": [
+      "Bug"
+    ],
+    "feature": [
+      "Enhancement",
+      "New Feature"
+    ]
+  }
+}

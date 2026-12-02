@@ -1,0 +1,5 @@
+metric,numpy %,pandas %,scikit-learn %,chi2,p_value,cramers_v,effect
+Issues that got a first human response,89.0,88.1,88.3,1.4,0.505,0.012,negligible
+Issues closed within 90 days,67.0,55.8,68.3,132.1,<0.001,0.121,small
+Issues still open,19.3,11.8,18.4,87.9,<0.001,0.099,negligible
+Pull requests merged,83.7,77.3,74.2,131.9,<0.001,0.085,negligible

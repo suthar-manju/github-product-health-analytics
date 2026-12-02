@@ -1,0 +1,5 @@
+metric,n,H,p_value,eta_squared,effect
+First response time (hours),7943,272.4,<0.001,0.034,small
+Time to close (days),7594,407.3,<0.001,0.053,small
+PR merge time (days),14317,606.8,<0.001,0.042,small
+Backlog age of open issues (days),1387,22.9,<0.001,0.015,small

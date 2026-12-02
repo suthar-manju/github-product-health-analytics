@@ -1,0 +1,4 @@
+repo,responded_issues,median_hours,p90_hours,pct_responded_within_48h
+numpy/numpy,2332,4.9,129.1,74.2
+pandas-dev/pandas,3822,11.4,549.7,63.8
+scikit-learn/scikit-learn,1789,13.6,179.3,65.1

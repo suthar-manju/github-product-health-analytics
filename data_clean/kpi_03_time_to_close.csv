@@ -1,0 +1,4 @@
+repo,issues,closed_issues,median_days_to_close,p90_days_to_close,pct_closed_7d,pct_closed_30d,pct_closed_90d
+numpy/numpy,2619,2114,3.39,274.9,47.7,59.9,67.0
+pandas-dev/pandas,4337,3827,20.84,890.3,34.6,47.0,55.8
+scikit-learn/scikit-learn,2025,1653,5.04,210.4,44.9,59.0,68.3
